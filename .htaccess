@@ -1,0 +1,15 @@
+RewriteEngine On
+
+RewriteRule ^login$ login.php
+
+#controller 
+RewriteRule ^userController$ controller/userController.php
+RewriteRule ^contactController$ controller/contactController.php
+
+#model 
+RewriteRule ^userModel$ model/userModel.php
+RewriteRule ^contactModel$ cmodel/contactModel.php
+
+#view
+RewriteRule ^listUser$ view/users.php
+RewriteRule ^listContact$ view/contacts.php
